@@ -24,8 +24,8 @@ The AI Scrum Master revolutionizes how agile teams manage sprints by combining a
 ### Quick Start
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ai-scrum-master.git
-cd ai-scrum-master
+git clone https://github.com/itsnothuy/Scruminizer.git
+cd Scruminizer
 
 # Start Backend (Terminal 1)
 cd backend
@@ -277,8 +277,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Demo Video**: [Watch on YouTube](#)
 - **Documentation**: [Full Docs](docs/)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/ai-scrum-master/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/ai-scrum-master/discussions)
+- **Issues**: [GitHub Issues](https://github.com/itsnothuy/Scruminizer/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/itsnothuy/Scruminizer/discussions)
 
 ---
 
@@ -286,7 +286,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **🤖 AI Scrum Master - Transforming Agile Teams with Intelligence**
 
-[⭐ Star this repo](https://github.com/yourusername/ai-scrum-master) | [🍴 Fork it](https://github.com/yourusername/ai-scrum-master/fork) | [📝 Report Bug](https://github.com/yourusername/ai-scrum-master/issues)
+[⭐ Star this repo](https://github.com/itsnothuy/Scruminizer) | [🍴 Fork it](https://github.com/itsnothuy/Scruminizer/fork) | [📝 Report Bug](https://github.com/itsnothuy/Scruminizer/issues)
 
 Made with ❤️ by developers, for developers
 

@@ -4,8 +4,8 @@
 
 ### 1. Clone and Install
 ```bash
-git clone https://github.com/yourusername/ai-scrum-master.git
-cd ai-scrum-master
+git clone https://github.com/itsnothuy/Scruminizer.git
+cd Scruminizer
 
 # Install backend dependencies
 cd backend && npm install
@@ -99,7 +99,7 @@ The application includes enhanced demo data for presentations. All integrations 
 
 ### Getting Help
 
-- Check the [Issues](https://github.com/yourusername/ai-scrum-master/issues) page
+- Check the [Issues](https://github.com/itsnothuy/Scruminizer/issues) page
 - Review the demo scripts: `DEMO_PRESENTATION.md`
 - Consult the full documentation in `/docs`
 
